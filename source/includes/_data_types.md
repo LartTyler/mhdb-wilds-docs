@@ -8,10 +8,13 @@ Included here are data types shared across several parts of the API.
     "Integer": 123,
     "Float": 12.34,
     "Boolean": true,
-    "Percent": "48",
+    "Percent": 48,
     "Enum<Element>": "fire",
     "Array<Element>": ["fire", "water"],
-    "DateTime": "2025-02-22T00:00:00Z"
+    "DateTime": "2025-02-22T00:00:00Z",
+    "Discriminant<WeaponKind>": "charge-blade",
+    "Option<String> (defined)": "This value is set.",
+    "Option<String> (undefined)": null
 }
 ```
 
@@ -26,6 +29,7 @@ Included here are data types shared across several parts of the API.
 |Array&lt;T>|An array containing zero or more values of type `T`.|
 |DateTime|An [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601#Combined_date_and_time_representations) string representing date and time, in UTC.|
 |Discriminant&lt;T>|A value of type `T` that indicates which subtype the object represents. See [Union Types](#union-types) for more information.|
+|Option&lt;T>|A value of type `T` that may not be set (represented by `null` in the API).|
 
 ## GameId
 The game ID type represents an identifier derived from the game files. This value is a 32-bit signed integer, and will
