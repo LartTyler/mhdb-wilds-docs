@@ -400,6 +400,14 @@ curl "{{URL}}/en/monsters"
 
 This is a list endpoint, and supports [filtering](#filtering-objects-in-the-response).
 
+**Please note** that prior to 2026-12-18, only large monsters existed in the API. To maintain backwards compatibility,
+you must include the `includeSmallMonsters` query parameter with your request if you want to include small monsters as
+well. This will be necessary until at least 2027-01-23 to avoid breaking existing applications. After 2027-01-23, the
+query parameter will no longer function, and _all_ monsters will be included in the response. An example using this
+query parameter is below.
+
+`GET {{URL}}/{locale}/monsters?includeSmallMonsters=true`
+
 ##### HTTP Request
 `GET {{URL}}/{locale}/monsters`
 
