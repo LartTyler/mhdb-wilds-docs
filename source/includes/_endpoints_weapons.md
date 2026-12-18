@@ -100,7 +100,7 @@ A [union type](#union-types), identified by the `kind` field.
 |Property|Type|Description|
 |---|---|---|
 |id|Integer|The weapon's ID|
-|gameId|[GameId](#gameid)|The ID used by the game files to identify the weapon; unique only for weapons with the same [`kind`](#weaponkind)|
+|gameId|[GameId](#gameid)|The ID used by the game files to identify the weapon; unique only for weapons with the same [`kind`](#weapon-types)|
 |kind|Discriminant<[WeaponKind](#weapon-types)>|The discriminant for the [tagged union](#union-types)|
 |name|String|The weapon's name|
 |rarity|Integer|The weapon's rarity|
