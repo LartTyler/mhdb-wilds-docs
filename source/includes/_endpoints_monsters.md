@@ -405,7 +405,7 @@ This is a list endpoint, and supports [filtering](#filtering-objects-in-the-resp
 
 ## Retrieve a monster
 ```shell
-curl "{{URL}}/en/monsters/20"
+curl "{{URL}}/en/monsters/21"
 ```
 
 > Returns a single [Monster] object.
